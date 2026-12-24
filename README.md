@@ -1,2 +1,2 @@
-# Spotify frontendclone 
+# Spotify frontend clone 
 made from local device
